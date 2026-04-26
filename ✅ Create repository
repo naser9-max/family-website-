@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Family Website</title>
+</head>
+<body>
+
+<h1>Welcome to Our Family Website</h1>
+<p>This website helps our family stay organized.</p>
+
+<h2>Features:</h2>
+<ul>
+<li>Family Calendar</li>
+<li>To-do List</li>
+<li>Events</li>
+<li>Reminders</li>
+</ul>
+
+</body>
+</html>
