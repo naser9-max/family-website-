@@ -1,20 +1,123 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar">
 <head>
-<title>Family Website</title>
+<meta charset="UTF-8">
+<title>Family Quest</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(#e3f2fd,#ffffff);
+  direction:rtl;
+  text-align:center;
+}
+header{
+  background:#0d47a1;
+  color:white;
+  padding:35px 15px;
+}
+header h1{
+  margin:0;
+  font-size:32px;
+}
+header p{
+  font-size:18px;
+}
+section{
+  background:white;
+  margin:20px;
+  padding:22px;
+  border-radius:18px;
+  box-shadow:0 4px 12px #cfd8dc;
+}
+h2{
+  color:#0d47a1;
+}
+ul{
+  text-align:right;
+  display:inline-block;
+  line-height:2;
+}
+.card{
+  background:#f1f8ff;
+  border:2px solid #bbdefb;
+}
+button{
+  background:#1565c0;
+  color:white;
+  border:none;
+  padding:14px 28px;
+  border-radius:12px;
+  font-size:18px;
+}
+footer{
+  background:#0d47a1;
+  color:white;
+  padding:15px;
+  margin-top:20px;
+}
+</style>
 </head>
+
 <body>
 
-<h1>Welcome to Our Family Website</h1>
-<p>This website helps our family stay organized.</p>
+<header>
+  <h1>🎯 Family Quest</h1>
+  <p>موقع لإدارة مهام الأسرة بطريقة ممتعة ومنظمة</p>
+</header>
 
-<h2>Features:</h2>
-<ul>
-<li>Family Calendar</li>
-<li>To-do List</li>
-<li>Events</li>
-<li>Reminders</li>
-</ul>
+<section>
+  <h2>📌 فكرة المشروع</h2>
+  <p>
+    يهدف مشروع Family Quest إلى مساعدة الأسرة على تنظيم المهام اليومية،
+    وتشجيع الأطفال على تحمل المسؤولية من خلال نظام نقاط ومكافآت.
+  </p>
+</section>
+
+<section class="card">
+  <h2>✨ مميزات التطبيق</h2>
+  <ul>
+    <li>إضافة مهام يومية للأطفال.</li>
+    <li>تحديد نقاط لكل مهمة.</li>
+    <li>رفع صورة لإثبات إنجاز المهمة.</li>
+    <li>موافقة الوالدين قبل احتساب النقاط.</li>
+    <li>لوحة متابعة للتقدم الأسبوعي.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>⚙️ كيف يعمل التطبيق؟</h2>
+  <p>
+    يختار الطفل المهمة المطلوبة، ثم يقوم بتنفيذها، وبعد ذلك يرفع صورة.
+    يقوم الوالد أو الوالدة بمراجعة المهمة والموافقة عليها، ثم يحصل الطفل على النقاط.
+  </p>
+</section>
+
+<section class="card">
+  <h2>🎯 الهدف من المشروع</h2>
+  <p>
+    تشجيع الأطفال على التعاون، وتنظيم الوقت، وتحمل المسؤولية داخل الأسرة
+    بطريقة ممتعة وآمنة.
+  </p>
+</section>
+
+<section>
+  <h2>👨‍👩‍👧‍👦 المستخدمون</h2>
+  <p>
+    التطبيق مخصص للوالدين والأطفال، حيث يستطيع الوالدان إضافة المهام،
+    ويستطيع الأطفال إنجازها وكسب النقاط.
+  </p>
+</section>
+
+<section>
+  <h2>🚀 ابدأ الآن</h2>
+  <button>ابدأ التحدي</button>
+</section>
+
+<footer>
+  <p>Family Quest © 2026</p>
+</footer>
 
 </body>
 </html>
